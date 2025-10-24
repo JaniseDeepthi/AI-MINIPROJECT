@@ -1,0 +1,5 @@
+Teacher,Subject,AvailableSlots
+Mr. Kumar,AI,Mon_9AM;Mon_10AM;Tue_9AM;Wed_9AM
+Ms. Priya,ML,Mon_10AM;Tue_10AM;Wed_10AM
+Mr. John,DBMS,Mon_11AM;Tue_11AM;Wed_11AM
+Ms. Sneha,Python,Mon_9AM;Tue_9AM;Wed_9AM
